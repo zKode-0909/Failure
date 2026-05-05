@@ -1,0 +1,19 @@
+{
+    "name": "Game.GOAP",
+    "rootNamespace": "",
+    "references": [
+        "GUID:fea3f28455f96ed4dab63a1af213ee74",
+        "GUID:f0c93f4b5dc414f4c99167df64d2880e",
+        "GUID:a312b7735279f4e4683a754d322e7cd7",
+        "GUID:c79440212a02e6945bad1cf7507b94bf"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

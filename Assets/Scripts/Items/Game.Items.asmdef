@@ -1,0 +1,16 @@
+{
+    "name": "Game.Items",
+    "rootNamespace": "",
+    "references": [
+        "GUID:fea3f28455f96ed4dab63a1af213ee74"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

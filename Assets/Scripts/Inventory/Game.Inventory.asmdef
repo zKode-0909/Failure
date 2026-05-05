@@ -1,0 +1,17 @@
+{
+    "name": "Game.Inventory",
+    "rootNamespace": "",
+    "references": [
+        "GUID:a312b7735279f4e4683a754d322e7cd7",
+        "GUID:fea3f28455f96ed4dab63a1af213ee74"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
